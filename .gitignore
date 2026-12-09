@@ -1,0 +1,7 @@
+# Only the CM notes (and the MOC they link to) are versioned.
+/*
+!/.gitignore
+!/CPPMA — MOC.md
+!/CM/
+/CM/*
+!/CM/*.md
